@@ -98,20 +98,23 @@ export default function Home() {
             </div>
             <div className="flex gap-3">
               <select
-                className="bg-slate-50 text-slate-700 font-medium rounded-2xl p-3.5 outline-none cursor-pointer hover:bg-slate-100 transition-colors border border-transparent focus:border-blue-300"
-                value={subject}
-                onChange={(e) => setSubject(e.target.value)}
-              >
-                <option value="">Предмет</option>
-                <option>Математика</option>
-                <option>Русский язык</option>
-                <option>География</option>
-                <option>Химия</option>
-                <option>Физика</option>
-                <option>История</option>
-                <option>Биология</option>
-              </select>
-              <select
+  className="bg-slate-50 text-slate-700 font-medium rounded-2xl p-3.5 outline-none cursor-pointer hover:bg-slate-100 transition-colors border border-transparent focus:border-blue-300"
+  value={subject}
+  onChange={(e) => setSubject(e.target.value)}
+>
+  <option value="">Все предметы</option>
+  <option>Математика</option>
+  <option>Русский язык</option>
+  <option>География</option>
+  <option>Химия</option>
+  <option>Физика</option>
+  <option>История</option>
+  <option>Биология</option>
+  <option>Информатика</option>
+  <option>Английский язык</option>
+  <option>Литература</option>
+  <option>Обществознание</option>
+</select>
                 className="bg-slate-50 text-slate-700 font-medium rounded-2xl p-3.5 outline-none cursor-pointer hover:bg-slate-100 transition-colors border border-transparent focus:border-blue-300"
                 value={klass}
                 onChange={(e) => setKlass(e.target.value)}
